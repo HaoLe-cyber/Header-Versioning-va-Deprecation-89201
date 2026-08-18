@@ -1,0 +1,12 @@
+{
+  "name": "header-versioning-deprecation",
+  "version": "1.0.0",
+  "description": "Demo Header Versioning và Deprecation cho REST API - PTIT K24 AI Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
